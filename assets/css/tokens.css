@@ -1,0 +1,30 @@
+:root {
+  /* Colores de marca (ajustar por cliente) */
+  --color-primary: #0f172a;
+  --color-primary-contrast: #ffffff;
+  --color-accent: #16a34a;
+  --color-accent-hover: #15803d;
+
+  /* Superficies y texto */
+  --color-bg: #ffffff;
+  --color-surface: #f8fafc;
+  --color-border: #e2e8f0;
+  --color-text: #0f172a;
+  --color-text-muted: #475569;
+
+  /* Tipografía */
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-size-base: 1rem;
+  --line-height-base: 1.6;
+
+  /* Geometría y espaciado */
+  --container-max: 1120px;
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-pill: 999px;
+  --header-height: 68px;
+
+  /* Sombras */
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.06);
+  --shadow-md: 0 10px 25px rgba(15, 23, 42, 0.08);
+}
